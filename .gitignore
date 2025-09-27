@@ -1,0 +1,80 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+# Rust/Cargo
+/target/
+**/*.rs.bk
+.cargo-ok
+
+# Internet Computer / DFX
+.dfx/
+.azle/
+.vessel/
+.icrc-ledger/
+canister_ids.json
+
+# ICP Canisters deployment artifacts (ic-canisters directory)
+ic-canisters/.dfx/
+ic-canisters/canister_ids.json
+ic-canisters/.azle/
+ic-canisters/.vessel/
+ic-canisters/.icrc-ledger/
+ic-canisters/target/
+ic-canisters/**/target/
+ic-canisters/**/*.wasm
+ic-canisters/**/*.did
+ic-canisters/.env
+ic-canisters/.env.local
+ic-canisters/.env.*.local
+ic-canisters/.cargo-ok
+ic-canisters/**/.cargo-ok
+
+# Build artifacts
+/build/
+/out/
+
+# Test artifacts
+/coverage/
+.nyc_output/
+
+# Cache
+.cache/
+.parcel-cache/
+.npm
+
+# Temporary files
+*.tmp
+*.bak
+.temp/
+temp/
+
+# OS specific
+Thumbs.db
+desktop.ini
+
+
+.env
