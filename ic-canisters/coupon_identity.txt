@@ -1,0 +1,14 @@
+2862962 address journey boring staff cheese escape mercy regular olive pony cloud used candy label cricket gravity lonely coast tooth globe like empty void surround
+
+
+# Create a canister using your cycles balance (this creates a wallet)
+dfx ledger create-canister $(dfx identity get-principal) --amount 0.1 --network ic
+
+# The above command will output a canister ID like: rdmx6-jaaaa-aaaah-qcaiq-cai
+# Copy that canister ID and use it to deploy your wallet:
+dfx identity deploy-wallet <canister-id-from-above> --network ic
+
+Your principal for ICP wallets and decentralized exchanges: o4re6-x67mm-eldjo-ftqak-uigwz-egoqe-dc357-e6feo-ayspn-7nwue-mqe
+(run `dfx identity get-principal` to display)
+
+dfx identity deploy-wallet o4re6-x67mm-eldjo-ftqak-uigwz-egoqe-dc357-e6feo-ayspn-7nwue-mqe --network ic
