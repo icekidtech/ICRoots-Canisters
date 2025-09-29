@@ -1,0 +1,21 @@
+✅ Mainnet Deployment Complete!
+=================================
+🚀 Canister URLs:
+Event Bus: https://yzini-5yaaa-aaaaj-a2gsq-cai.ic0.app
+Trust AI: https://yqlgu-lqaaa-aaaaj-a2gta-cai.ic0.app
+Repute: https://yxkaa-giaaa-aaaaj-a2gtq-cai.ic0.app
+Collateral: https://z2eeo-jaaaa-aaaaj-a2gua-cai.ic0.app
+Loans: https://z5fc2-eyaaa-aaaaj-a2guq-cai.ic0.app
+
+📋 Environment Variables for Frontend:
+export CANISTER_ID_EVENT_BUS_BACKEND=yzini-5yaaa-aaaaj-a2gsq-cai
+export CANISTER_ID_TRUST_AI_BACKEND=yqlgu-lqaaa-aaaaj-a2gta-cai
+export CANISTER_ID_REPUTE_BACKEND=yxkaa-giaaa-aaaaj-a2gtq-cai
+export CANISTER_ID_COLLATERAL_BACKEND=z2eeo-jaaaa-aaaaj-a2gua-cai
+export CANISTER_ID_LOANS_BACKEND=z5fc2-eyaaa-aaaaj-a2guq-cai
+export DFX_NETWORK=ic
+
+🧪 Run tests on mainnet:
+./scripts/test-mainnet.sh
+
+🎉 Ready for production!
