@@ -1,0 +1,18 @@
+# Create recovery phrase file
+echo "address journey boring staff cheese escape mercy regular olive pony cloud used candy label cricket gravity lonely coast tooth globe like empty void surround" > recovery_phrase.txt
+
+# Import your identity
+dfx identity import coupon_identity --seed-file recovery_phrase.txt
+
+# Switch to imported identity
+dfx identity use coupon_identity
+
+# Verify identity
+dfx identity whoami
+dfx identity get-principal
+
+# Check cycles balance
+dfx cycles balance --network ic
+
+
+rm recovery_phrase.txt
